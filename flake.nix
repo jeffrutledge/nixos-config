@@ -105,6 +105,7 @@
             })
             (caffeine.mkToggle { lockCmd = "echo \"lock command placeholder\""; })
             caffeine.status
+            caffeine.reset
             brightness.update
             brightness.status
             swaySession.cli

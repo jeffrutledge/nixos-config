@@ -82,6 +82,7 @@ in
       enable = true;
       events = {
         before-sleep = lockCmd;
+        after-resume = "${caffeine.reset}/bin/caffeine-reset";
         lock = lockCmd;
       };
       timeouts = [
