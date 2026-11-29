@@ -1,7 +1,7 @@
 # Agents
 
 - Do not make extra changes! Only make the changes requested!
-- Do not commit changes without asking!
+- Commit changes by default once the requested change is done and the post change hooks pass. Do not push without asking.
 
 ## Memory
 
