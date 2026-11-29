@@ -27,6 +27,8 @@
   # locked screen's lock process) to recover from a frozen system without
   # a hard power-off, which has caused btrfs corruption in the past.
   boot.kernel.sysctl."kernel.sysrq" = 180;
+  boot.kernel.sysctl."kernel.panic" = 10;
+  boot.kernel.sysctl."kernel.panic_on_oops" = 1;
 
   nix.settings.experimental-features = [
     "nix-command"
