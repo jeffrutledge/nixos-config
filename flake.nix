@@ -67,6 +67,7 @@
           ./btrfs-snapshots.nix
           ./btrfs-scrub.nix
           ./form-logger-udev.nix
+          ./printing.nix
           inputs.home-manager.nixosModules.home-manager
           {
             home-manager = {
